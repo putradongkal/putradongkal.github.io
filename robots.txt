@@ -1,0 +1,6 @@
+# irfan.web.id: halaman portofolio Irfan boleh diindeks mesin pencari
+# dan dibaca crawler pencarian AI.
+User-agent: *
+Allow: /
+
+Sitemap: https://irfan.web.id/sitemap.xml

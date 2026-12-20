@@ -1,0 +1,55 @@
+# Irfan, Fullstack Engineer Indonesia
+
+> Irfan adalah freelance fullstack engineer Indonesia yang melayani klien secara online dan remote. Sejak 2017 ia membangun aplikasi web untuk operasional, dari database sampai server: sistem informasi sekolah dan kepegawaian, platform event, voting, dan e-ticketing, aplikasi pengelolaan apotek dan kasir multi-outlet, tools kreator video, web apps, mobile apps berbasis PWA, website perusahaan, serta keamanan dan perawatan server.
+
+Situs resmi: https://irfan.web.id/
+
+## Layanan
+
+- Sistem informasi sekolah dan kepegawaian: portal internal untuk data akademik, presensi, dan payroll, dengan hak akses sesuai peran penggunanya.
+- Platform event, voting, dan e-ticketing: voting terverifikasi server, tiket barcode, dan penilaian juri dari tablet dalam satu platform.
+- Aplikasi bisnis dan kasir multi-outlet: kasir dan stok tercatat per outlet dalam satu sistem, dengan aturan bisnis di dalam sistemnya.
+- Web Apps: aplikasi berbasis web untuk dashboard, portal internal, dan alur kerja yang dipakai dari browser, terhubung ke database dan server yang sama.
+- Mobile Apps: aplikasi untuk dipakai di ponsel, termasuk PWA yang bisa dipasang di layar utama dan tetap bekerja saat koneksi terbatas, seperti NaikJilid.
+- Website perusahaan dan landing page: layanan yang mudah dipindai dan jalur WhatsApp atau email yang terlihat.
+- Keamanan dan perawatan server: pemeriksaan konfigurasi yang terbuka ke publik, penutupan akses yang tidak perlu, dan perawatan server setelah sistem berjalan.
+
+## Halaman layanan Tasikmalaya
+
+- [Jasa pembuatan web Tasikmalaya](https://irfan.web.id/jasa-pembuatan-web-tasikmalaya.html): halaman layanan jasa pembuatan website dan web apps untuk bisnis, sekolah, dan penyelenggara event di Tasikmalaya, Jawa Barat, Indonesia. Irfan melayani klien di Tasikmalaya secara online dan remote, konsultasi dan pengerjaan lewat WhatsApp dan pertemuan daring, dari pemetaan alur, ruang lingkup tertulis, pembangunan bertahap, sampai deploy dan serah terima di server klien.
+- Layanan di halaman itu: website perusahaan dan landing page, web apps dengan dashboard dan portal internal, sistem informasi sekolah dan kepegawaian, platform event, voting, dan e-ticketing, aplikasi bisnis dan kasir multi-outlet, mobile apps berbasis PWA, serta keamanan dan perawatan server.
+- Bukti karya yang dirujuk halaman itu: BPMVote, SIAKAD SDIT Insan Madani Palopo, Aplikasi Pengelolaan Apotek, dan NaikJilid, dengan tautan ke halaman Semua Karya untuk delapan karya lengkap.
+
+## Karya
+
+Beranda (https://irfan.web.id/#portofolio) menampilkan empat karya unggulan: BPMVote, SIAKAD SDIT Insan Madani Palopo, Aplikasi Pengelolaan Apotek, dan NaikJilid. Halaman Semua Karya (https://irfan.web.id/karya.html) menampilkan delapan karya lengkap, dari platform event dan sistem sekolah sampai tools kreator video dan website perusahaan pigment paste.
+
+- [BPMVote](https://bpmvote.com/): platform publik milik Irfan untuk menjalankan event. Peserta voting dengan verifikasi server sebelum poin masuk ke klasemen, panitia menjual tiket, dan klasemen mengikuti suara yang masuk.
+- [Barisan Pejuang Muda](https://barisanpejuangmuda.com/): situs publik milik Irfan untuk event organizer dan teknologi event kejuaraan LKBB dan paskibra, dengan layanan voting dan e-ticketing barcode anti-duplikasi, rekap lomba real-time dari tablet juri, dan trophy custom. Ini etalase penyelenggaranya, bukan platform voting seperti BPMVote.
+- SIAKAD SDIT Insan Madani Palopo: sistem internal sekolah, proyek klien SDIT Insan Madani Palopo, tanpa tautan publik. Sistem informasi akademik dengan dashboard admin, Master Qur'an untuk capaian tahfidz dan tilawah metode Wafa, statistik siswa Wafa dan Tahfidz aktif, serta grafik kenaikan tingkat per jilid dan per juz.
+- SIDIA SDIT Insan Madani Palopo: sistem internal kepegawaian, proyek klien SDIT Insan Madani Palopo, tanpa tautan publik. Portal kehadiran dan data pegawai dengan presensi geofencing GPS anti mock-location, presensi mobile dengan selfie dan scan QR, verifikasi tugas tambahan, dan payroll multi-unit.
+- Aplikasi Pengelolaan Apotek: produk SaaS milik Irfan untuk manajemen apotek dan kasir multi-outlet. Stok mengikuti FEFO (obat yang kedaluwarsa lebih dulu keluar lebih dulu), surat pesanan terkunci apoteker, stok tercatat per outlet mengikuti transaksi kasir, serta laporan Excel dan PDF.
+- [NaikJilid](https://naikjilid.irfan.web.id/): produk milik Irfan untuk administrasi PAUD Islam/RA dan TPQ. Satu data anak mencakup SPP/infak termasuk tunggakan, tabungan anak, progres setoran ngaji/tahfidz, kuitansi dan rekap kas, serta pengingat dan laporan ke wali melalui WhatsApp. Versi Lite berupa PWA yang dipasang di perangkat, data tersimpan lokal dan dapat dipakai offline, dengan aktivasi kode lisensi dan backup ekspor/impor.
+- [MonetHub](https://monethub.web.id/): tools untuk kreator video dengan multi-channel manager, bulk scheduling rilis video privat berurutan, bulk thumbnail changer, pilihan zona waktu, integrasi Google OAuth 2.0, serta aktivasi langganan QRIS.
+- [Cerepol](https://www.cerepol.com/): website PT. Star Chemindo Sejahtera, perusahaan manufaktur pigment paste sejak 2005, dengan pilihan warna, formulasi warna khusus, dan katalog warna. Pigment paste-nya dipakai untuk aplikasi fiberglass dan epoxy flooring seperti tangki, roofing, talang, perahu fiber, plywood, dan komponen otomotif.
+
+## Alat kerja
+
+- Aplikasi dan server: PHP, Laravel, CodeIgniter, Node.js, Linux.
+- Antarmuka: JavaScript, jQuery, HTML, CSS.
+- Database: MySQL, PostgreSQL.
+
+## Cara kerja
+
+1. Memetakan alur yang berjalan, dari formulir, spreadsheet, atau catatan yang sekarang dipakai.
+2. Menyepakati ruang lingkup tertulis sebelum pembangunan dimulai.
+3. Membangun bertahap, dari database sampai aturan bisnis, agar alur nyata bisa dicoba lebih awal.
+4. Deploy dan serah terima di server klien, termasuk pemeriksaan konfigurasi publik dan pendampingan pengguna pertama.
+
+## Kontak
+
+- WhatsApp: +62 812-8207-3819 (https://wa.me/6281282073819)
+- Email: qcutterz@gmail.com
+- Halaman kontak: https://irfan.web.id/#kontak
+
+Untuk pesan pertama, tiga hal yang membantu: masalah yang terasa, alur yang berjalan sekarang, dan siapa yang akan memakai sistemnya.
